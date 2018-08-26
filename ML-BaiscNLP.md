@@ -1,3 +1,8 @@
+###  `author: Zhaoji Wang`
+
+###  `e-mail: zjwang@buaa.edu.cn`
+
+
 # 文本匹配
 ## 整体流程
 > 百科语料（from: 百度百科爬虫） → 分词（用特定的连接符连接） → 发布语料到服务器上 → 发布jar包到服务器上或服务器打包 → Spark解析 → 训练 → hdfs拉模型回服务器 → 拉本地
